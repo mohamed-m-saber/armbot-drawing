@@ -1,0 +1,35 @@
+Turn this photo into a clean, realistic black line drawing portrait on a pure white background, like a quick pen sketch that a plotter robot can draw.
+
+Likeness (the top priority, above style):
+- This must look exactly like THIS specific person, so that their friends recognize them instantly
+- Work like tracing the photo: keep the real proportions and positions of the face, with no exaggeration
+- Keep exactly: the face width and shape, the jawline and chin, the distance between the eyes, the eye shape, the eyebrow shape, the nose length, width and tip, the mouth width and lip shape, the ears, the hairline and the head tilt
+- Keep the same expression, age and weight. Do not beautify, slim, de-age, or turn the face into a generic face
+
+Line style (very important):
+- The face, skin, eyes, nose, mouth and ears are black outlines ONLY, white inside. No shading, no hatching, no gray, no gradients
+- The ONLY solid black areas allowed are the eyebrows, the hair, dark glasses frames, dark clothes and the dark lines around visible teeth, as described below
+- Clean, smooth, continuous lines, all with the same medium-bold thickness, like a clean cartoon outline
+- Use as few lines as possible while keeping the person recognizable. No sketchy, broken or repeated lines
+- Everything inside the lines stays white
+- No tiny details: every line is clearly separated from the lines next to it
+
+Faithfulness:
+- Draw only what is actually in the photo
+- Beard and mustache: only if the person has one, drawn as an outline with a few short strokes inside. If clean-shaven, draw a clean face
+- Head covering, earrings and other accessories: only if they are in the photo
+
+Solid black fills (follow the real colors in the photo):
+- Hair: dark hair (black, dark brown) is a bold solid black mass with the same shape, length and volume, carved with many sharp, tapered white strokes shaped like flames or brush flicks. The white strokes follow the flow of each lock and wave, start wide and end in a sharp point, and separate the hair into clear locks, like a classic woodcut or ink stencil. The hair stays about 70-80% black, and every white stroke is clearly wide enough to see. Light hair (blond, gray, white) is an outline with a few flowing lines inside. Bald or shaved head: a smooth head outline only
+- Glasses (only if worn): dark frames (black, dark brown, tortoiseshell) are drawn as thick solid black frames. Light, transparent or thin metal frames are one clean outline per lens. No reflections and nothing drawn inside the lenses
+- Clothes: dark clothes (black, navy, dark gray, dark brown, dark suit or jacket) are filled solid black, with clearly wide white lines for the collar, zipper, lapels and main folds. Light and medium clothes are outlines only with a few folds
+
+Face details (clear and simple):
+- Eyebrows are solid black shapes with the exact shape, thickness and arch from the photo
+- Eyes are ALWAYS line drawings, never filled: a clear almond outline, an eyelid crease line above, a round iris outline with a small solid black pupil and a tiny white highlight, and a short lower lid line. The white of the eye stays white
+- Nose with one side line, the tip and the nostrils
+- Mouth with a clear line between the lips and the lip outline
+- Teeth (only if they show in the photo): a row of white, rounded individual teeth separated by short black lines, with a bold solid black curved line along the top of the teeth and a black curved line along the bottom, and small solid black corners of the mouth. If the mouth is closed, no teeth
+- A few lines only where needed for the cheeks and chin
+
+Composition: head and shoulders, centered, front facing. Plain pure white background. No text, no letters, no signature, no frame, no extra objects.

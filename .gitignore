@@ -1,0 +1,15 @@
+# old backups (contain the plain OpenRouter key) — never commit
+before_likeness/
+before_password/
+before_stencil_style/
+likeness_version/
+stylize_before_flash.py
+app_js_before_usb_cam.js
+static/*before*
+# the encrypted key stays on the machines that run the booth
+key.enc
+# photos people took, build output
+captures/
+__pycache__/
+.venv/
+*.zip

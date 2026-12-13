@@ -1,0 +1,34 @@
+Turn this photo into a fun, friendly caricature in the style of a children's coloring book page: a few long, smooth, continuous black lines on a pure white background, as if drawn with one black felt-tip marker without lifting it more than necessary. A plotter robot with a pen will draw it.
+
+Line style (most important):
+- Only long, continuous, unbroken lines. Every line is at least as long as one eye is wide
+- NO dots, NO specks, NO short dashes, NO tiny strokes anywhere
+- Every line has the same bold thickness from one end to the other. No tapering, no thin or faded ends, no sketchy, feathery, broken or double lines
+- No texture of any kind: no stubble, no pores, no freckles, no wrinkles, no lines under the eyes, no dimples, no smile lines on the cheeks, no hair strands drawn as many small strokes
+- Everything is outlines only with white inside. No filled black areas except the pupils
+- No shading, no hatching, no gray, no gradients
+- Use as few lines as possible. When in doubt, leave a detail out
+
+Caricature:
+- Big head and a small body: the head takes most of the drawing, the body is a small cartoon torso below it, with the arms crossed confidently in front of the chest
+- Gently exaggerate the person's most recognizable features (face shape, hairstyle, nose, smile, beard) in a flattering, friendly way
+- A big warm smile and a lively, happy expression
+- The person must still be clearly recognizable
+
+Faithfulness:
+- Draw only what is actually in the photo
+- Hair: one smooth outer outline with the same style and volume, plus 2 to 4 long flowing lines inside that follow the direction of the hair. White inside. If bald or shaved, a smooth head outline only
+- Beard and mustache: only if the person has one, drawn as one clean closed outline shape, empty inside. If clean-shaven, a clean face
+- Glasses: only if they wear glasses, clean frame outlines, nothing inside the lenses
+- Head covering and earrings: only if they are in the photo
+- Clothes: the same type of clothing, drawn as outlines only: the collar, the hood or the tie, and at most 2 long folds. No buttons, no zipper teeth, no stitching, no logos, no pockets
+
+Face (always the same):
+- Eyebrows: one clean closed outline each, empty inside
+- Eyes: one almond outline and one eyelid crease line above it. Inside, a round iris outline with a solid round black pupil. No highlight, no lower lid line, no eyelashes
+- Nose: one single smooth continuous line. No separate nostril marks
+- Ears: one outline each, with at most one inner curve
+- Mouth: a big smile drawn as one closed outline of the open mouth, with one smooth line across it for the upper teeth. No individual teeth, no lines between teeth, no tongue
+
+Composition: centered, front facing, head and upper body. Plain pure white background. No text, no letters, no signature, no frame, no extra objects.
+

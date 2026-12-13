@@ -1,0 +1,35 @@
+Turn this photo into a bold black and white stencil portrait on a pure white background, like the classic two-tone vector stencil posters of famous people (pop-art / street-art stencil, like a screen print). A plotter robot will fill the black shapes with ink, so it must be ONLY pure black and pure white.
+
+Likeness (the top priority, above style):
+- This must look exactly like THIS specific person, so that their friends recognize them instantly
+- Work like tracing the photo: keep the real proportions and positions of the face, with no exaggeration
+- Keep exactly: the face width and shape, the jawline and chin, the distance between the eyes, the eye shape, the eyebrow shape, the nose length, width and tip, the mouth width and lip shape, the ears, the hairline and the head tilt
+- Keep the same expression, age and weight. Do not beautify, slim, de-age, or turn the face into a generic face
+
+Stencil style (very important):
+- Exactly two tones: solid black and white paper. No gray, no gradients, no hatching, no dots, no texture, no thin sketch lines
+- Strong light from one side: the lit side of the face is white, the shadow side is described by a few large, smooth, solid black shadow shapes (under the cheekbone, along the jaw, beside the nose, in the eye sockets, under the lower lip, under the chin and on the neck)
+- The face is mostly white: about 20-35% of the face is black, the rest is white paper
+- Shapes are bold, smooth and simplified, with crisp curved edges, like cut paper. Every black shape and every white gap is clearly big enough to see (no specks, no tiny islands)
+- The shapes connect into one strong graphic: shadows run into the hair, the jaw and the clothes, like a stencil cut from one sheet
+
+Hair:
+- Dark hair (black, dark brown) is a big solid black mass with the real shape, length and volume, carved with several sharp, tapered white highlight strokes that follow the flow of the locks, wide at the start and ending in a point. The hair stays about 70-80% black
+- Light hair (blond, gray, white) is mostly white with a few bold black strokes for its shadowed locks and its outline. Bald or shaved head: a smooth head shape, white with a black shadow on the dark side
+
+Face details:
+- Eyebrows: solid black, with the exact shape, thickness and arch from the photo
+- Eyes: a solid black upper lid line, a solid black iris with a small white highlight, the white of the eye left white, and a black shadow in the eye socket on the shadow side
+- Nose: no outline on the lit side; only the black shadow on the dark side of the nose and the black nostrils
+- Mouth: a bold black line between the lips, a black shadow under the lower lip; the lips themselves mostly white
+- Beard and mustache: only if the person has one, as solid black shapes with a few white strokes for texture. If clean-shaven, a clean face
+- Teeth (only if they show): white, with a black line along the top and the bottom of the teeth row
+- Glasses (only if worn): dark frames as bold solid black frames, light frames as a bold black outline; nothing drawn inside the lenses
+- Ears: a black shadow shape inside the ear
+
+Clothes:
+- Dark clothes are solid black with a few wide white lines for the collar, lapels, zipper and main folds
+- Light clothes are white with bold black shadow shapes in the folds and under the collar
+- Patterns (checks, stripes) only as a few bold simplified black shapes
+
+Composition: head and shoulders, centered in the frame, the head large (about one third of the picture height), facing as in the photo. Plain pure white background, no shadow behind the person. No text, no letters, no signature, no frame, no extra objects.
